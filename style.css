@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: blueviolet;
+}
+
+.container {
+    background-color: white;
+    width: 60vmin;
+    height: 80vh;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 3em 1.5em;
+    left: 50%;
+    top: 50%;
+    border-radius: 30px;
+}
+
+.container img {
+    display: block;
+    height: 50vh;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.container h3 {
+    text-align: center;
+    font-weight: normal;
+    text-transform: capitalize;
+    padding: 1.5em 0.2em;
+    color: #737081;
+}
+
+.container button {
+    padding: 5px;
+    margin: 0 auto;
+    align-items: center;
+    display: flex;
+    margin-top: 10px;
+}
